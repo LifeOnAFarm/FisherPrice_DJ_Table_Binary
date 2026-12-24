@@ -46,7 +46,7 @@ To successfully flash a new firmware binary, you will need:
 
 ### Notes
 
-This project provides guidelines and firmware binaries for repair purposes only. We are not providing direct step-by-step flashing instructions—we assume that anyone attempting this has existing knowledge of flashrom, SPI flash operations, and hardware modification. If you are unfamiliar with these tools and techniques, we recommend learning through external resources before proceeding.
+This project provides guidelines and firmware binaries for repair purposes only. I am not providing direct step-by-step flashing instructions, I assume that anyone attempting this has existing knowledge of flashrom, SPI flash operations, and hardware modification. If you are unfamiliar with these tools and techniques, I recommend learning through external resources before proceeding.
 
 While it is possible to perform this operation without soldering experience by using adapters or chip clips, physically removing the chip from the board provides the best success rate and minimizes risk of damage to the device.
 
